@@ -1,0 +1,7 @@
+
+PORT=5000
+MONGODB_URI=mongodb+srv://shadowgrid_user:hifzaali1122786@cluster0.bipw12a.mongodb.net/shadow_grid
+JWT_SECRET=K8vN4xQp7Lm2Zr9Wc5Tj6Hs1Bf3Yd0UaPq8Mv4Xe
+ADMIN_EMAIL=ali1122223dd@gmail.com
+ADMIN_PASSWORD=hifzaali1122
+CLIENT_ORIGIN=http://localhost:5000
